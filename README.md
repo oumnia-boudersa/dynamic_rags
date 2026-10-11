@@ -203,7 +203,7 @@ Main fields:
 | `output_dir` | Results folder (a numbered sub-folder is created per run) |
 | `generation_seed` | Seed (42) |
 
-⚠️ The shipped configs use **different** `fewshot` values (0 / 3 / 7). For a fair comparison, override it identically for all strategies (see `--fewshot` below).
+
 
 ---
 
